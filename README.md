@@ -152,7 +152,7 @@ El deploy resuelve el `database_id` real en CI (no se commitea) y sincroniza los
 
 ### Pasar PayPal a live
 
-El código no cambia: lo decide la variable de repo `PAYPAL_MODE`.
+Desde el 2026-11-28 el deploy es **live por defecto** (webhook live `0D338119D13432115` en el workflow). Para volver a sandbox: variable de repo `PAYPAL_MODE` = `sandbox`.
 1. En developer.paypal.com, con la cuenta Business verificada, cambiar a **Live** → Apps & Credentials → crear una app REST.
 2. En esa app, agregar el webhook `https://<sitio>/api/paypal/webhook` con `PAYMENT.CAPTURE.COMPLETED`, `REFUNDED`, `REVERSED` y `DENIED`.
 3. En GitHub → Settings → Secrets and variables → Actions: secrets `PAYPAL_LIVE_CLIENT_ID`, `PAYPAL_LIVE_CLIENT_SECRET`,

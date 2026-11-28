@@ -54,7 +54,8 @@ Leelo antes de empezar y actualizalo al terminar (ver `AGENTS.md`).
   variable `PAYPAL_MODE=live` y los secrets `PAYPAL_LIVE_CLIENT_ID`, `PAYPAL_LIVE_CLIENT_SECRET`, `PAYPAL_LIVE_WEBHOOK_ID`
   (falla sin publicar si falta alguno); en live no se venden ni listan productos `test: true`. Pasos en README.
 - 2026-11-28: Joaquín cargó las credenciales live y creó el webhook live; deploy de prueba para activar live.
-- Pendiente (Joaquín): confirmar `PAYPAL_LIVE_WEBHOOK_ID` y la variable `PAYPAL_MODE=live`; dominio verificado en Resend para `MAIL_FROM`;
+- Live por defecto en `deploy.yml` (sin variable) con el webhook live `0D338119D13432115`; `PAYPAL_MODE=sandbox` vuelve atrás.
+- Pendiente (Joaquín): dominio verificado en Resend para `MAIL_FROM`;
   confirmar que el titular de PayPal coincide con el de la cuenta bancaria de EE.UU. antes de cobrar en serio.
 
 ### 2026-11-28 · Claude (dropshipping) — 9 accesorios activados
