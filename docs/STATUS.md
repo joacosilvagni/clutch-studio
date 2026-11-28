@@ -53,7 +53,8 @@ Leelo antes de empezar y actualizalo al terminar (ver `AGENTS.md`).
 - Hecho: PR #9 y #10 mergeados y desplegados; compra física de prueba en sandbox OK (Joaquín). `deploy.yml` pasa a live con la
   variable `PAYPAL_MODE=live` y los secrets `PAYPAL_LIVE_CLIENT_ID`, `PAYPAL_LIVE_CLIENT_SECRET`, `PAYPAL_LIVE_WEBHOOK_ID`
   (falla sin publicar si falta alguno); en live no se venden ni listan productos `test: true`. Pasos en README.
-- Pendiente (Joaquín): app REST live + webhook live, secrets y variable; dominio verificado en Resend para `MAIL_FROM`;
+- 2026-11-28: Joaquín cargó las credenciales live y creó el webhook live; deploy de prueba para activar live.
+- Pendiente (Joaquín): confirmar `PAYPAL_LIVE_WEBHOOK_ID` y la variable `PAYPAL_MODE=live`; dominio verificado en Resend para `MAIL_FROM`;
   confirmar que el titular de PayPal coincide con el de la cuenta bancaria de EE.UU. antes de cobrar en serio.
 
 ### 2026-11-28 · Claude (dropshipping) — 9 accesorios activados
